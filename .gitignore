@@ -1,0 +1,8 @@
+nimcache/
+*.exe
+*.dSYM/
+# Compiled tests: Nim writes extensionless executables next to the sources, so ignore by shape, not by name
+tests/**/test_*
+!tests/**/test_*.nim
+!tests/**/test_*/
+tests/**/*.dSYM/
